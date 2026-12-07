@@ -1,0 +1,21 @@
+{
+  "name": "audit",
+  "version": "1.0.0",
+  "description": "安全依赖审计是针对某个工程所以的直接依赖和间接依赖进行安全验证，发现其是否包含潜藏的风险",
+  "license": "ISC",
+  "author": "",
+  "type": "module",
+  "main": "auditPackage.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "audit": "node test/test.js",
+    "mcp": "node mcpServer.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "fs": "0.0.1-security",
+    "path": "^0.12.7",
+    "url": "^0.11.4",
+    "zod": "^4.6.7"
+  }
+}
